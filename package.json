@@ -1,0 +1,17 @@
+{
+  "name": "travelpro-business-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel business management app starter",
+  "scripts": {
+    "start": "npx http-server . -p 5173"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "http-server": "^14.1.1"
+  }
+}
