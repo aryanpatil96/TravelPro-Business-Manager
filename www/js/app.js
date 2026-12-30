@@ -2,8 +2,8 @@
    1) Add your Supabase project URL and anon/publishable key below.
    2) Run supabase-schema.sql in Supabase SQL Editor before using the app.
 */
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://rfvxsahgkyrycjutkucb.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_rSnUbG1VdzVM62ndDmiRcA_XIATDnhA";
 const supabaseReady = window.supabase && SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_");
 const db = supabaseReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
 
